@@ -1,3 +1,7 @@
+
+
+
+
 # Atividade Individual 2 — Mensageria (Rota Vital)
 
 Sistema simples de fila compatível com Amazon SQS para geração de guias de transporte do **Rota Vital**, usando um produtor e consumidores em Python (`boto3`).
@@ -84,6 +88,9 @@ No modelo **síncrono**, o hospital chama o serviço de guias e fica esperando a
 - **O que se perde:** a resposta não volta na hora na mesma requisição (o sistema precisa consultar o status depois ou ser avisado), além de aumentar um pouco a complexidade da infraestrutura (lidar com fila, idempotência e monitoramento de falhas).
 
 ---
+
+## Video:
+https://github.com/user-attachments/assets/3e05e552-1021-4081-971c-a55c1c8a1f6b
 
 ## Uso de IA
 
